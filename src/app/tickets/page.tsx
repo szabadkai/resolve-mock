@@ -26,8 +26,6 @@ import {
 import { CSS } from '@dnd-kit/utilities';
 import {
   Ticket,
-  TicketStatus,
-  TicketPriority,
   Plus,
   Search,
   Filter,
@@ -121,12 +119,10 @@ function SortableTicketCard({ ticket }: { ticket: TicketType }) {
 }
 
 function TicketColumn({ 
-  status, 
   label, 
   color, 
   tickets 
 }: { 
-  status: TicketStatusType; 
   label: string; 
   color: string; 
   tickets: TicketType[] 

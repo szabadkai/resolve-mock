@@ -23,7 +23,7 @@ import {
 } from 'lucide-react';
 
 export default function SessionsPage() {
-  const { currentUser, sessions, activeSessions, devices } = useAppStore();
+  const { currentUser, sessions, activeSessions } = useAppStore();
 
   if (!currentUser) return null;
 

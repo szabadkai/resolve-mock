@@ -7,9 +7,7 @@ import { Button } from '@/components/ui/button';
 import {
   Monitor,
   Ticket,
-  Users,
   Activity,
-  TrendingUp,
   AlertTriangle,
   CheckCircle,
   Clock,
@@ -96,7 +94,7 @@ export default function DashboardPage() {
       <div>
         <h1 className="text-3xl font-bold text-gray-900">Dashboard</h1>
         <p className="text-gray-600">
-          Welcome to Resolve Mock, {currentUser.name}. Here's what's happening across your IT infrastructure.
+          Welcome to Resolve Mock, {currentUser.name}. Here&apos;s what&apos;s happening across your IT infrastructure.
         </p>
       </div>
 

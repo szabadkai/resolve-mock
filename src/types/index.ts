@@ -70,7 +70,7 @@ export interface TicketEvent {
   id: string;
   ticketId: string;
   type: TicketEventType;
-  payload: Record<string, any>;
+  payload: Record<string, unknown>;
   createdAt: Date;
   actor?: User;
 }
@@ -100,7 +100,7 @@ export interface SessionEvent {
   id: string;
   sessionId: string;
   type: SessionEventType;
-  payload: Record<string, any>;
+  payload: Record<string, unknown>;
   timestamp: Date;
 }
 
@@ -166,7 +166,7 @@ export interface AuditLog {
   action: string;
   resourceType: string;
   resourceId: string;
-  metadata: Record<string, any>;
+  metadata: Record<string, unknown>;
   timestamp: Date;
   ipAddress?: string;
 }

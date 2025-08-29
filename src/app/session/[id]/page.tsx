@@ -4,18 +4,15 @@ import { useState, useEffect, useRef } from 'react';
 import { useParams, useRouter } from 'next/navigation';
 import { useAppStore } from '@/store/useAppStore';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { 
-  Monitor, 
   MessageSquare, 
   Terminal, 
   Clipboard, 
   Upload, 
   Download,
-  Phone,
   PhoneOff,
   Maximize2,
   Settings,
@@ -102,7 +99,7 @@ export default function SessionPage() {
     return (
       <div className="min-h-screen flex items-center justify-center">
         <div className="text-center">
-          <p className="text-gray-600">Session not found or you don't have access</p>
+          <p className="text-gray-600">Session not found or you don&apos;t have access</p>
           <Button className="mt-4" onClick={() => router.push('/sessions')}>
             Back to Sessions
           </Button>

@@ -30,7 +30,7 @@ export default function LoginForm() {
       } else {
         toast.error('Invalid credentials. Please try again.');
       }
-    } catch (error) {
+    } catch {
       toast.error('Login failed. Please try again.');
     } finally {
       setIsLoading(false);

@@ -4,16 +4,12 @@ import {
   Ticket,
   Session,
   Automation,
-  AutomationResult,
   InstalledApp,
   TicketEvent,
-  SessionEvent,
   AuditLog,
   Role,
   TicketPriority,
   TicketStatus,
-  ChatMessage,
-  CommandExecution,
 } from "@/types";
 
 // Utility function to generate consistent IDs
@@ -242,7 +238,7 @@ export const mockAutomations: Automation[] = [
 const createTicketEvent = (
   ticketId: string,
   type: TicketEvent["type"], 
-  payload: Record<string, any>,
+  payload: Record<string, unknown>,
   timestamp: Date = new Date(),
   actor?: User
 ): TicketEvent => ({
